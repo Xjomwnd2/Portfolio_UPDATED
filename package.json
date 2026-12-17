@@ -1,0 +1,17 @@
+{
+  "name": "joel_ndiba_mwaura_professional_portfolio_updated",
+  "version": "1.0.0",
+  "description": "A responsive, one-page professional portfolio for teaching, education technology and web-development job applications.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite --host 0.0.0.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "vite": "^8.4.4"
+  }
+}
